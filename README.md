@@ -12,7 +12,7 @@ Projeto do **Squad 10** na Residência Tecnológica Rise-Up 2026.2 (Porto Digita
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 
-**Veja em menos de um minuto:** [vídeo de demonstração](docs/demo/demonstracao.mp4) | [site de apresentação](https://joaopedro071.github.io/squad10-landing/)
+**Veja em menos de um minuto:** [vídeo de demonstração](docs/demo/demonstracao.mp4) | [site de apresentação](https://apresentacaosquad10riseup.vercel.app)
 
 ## Sumário
 
